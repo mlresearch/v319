@@ -3,9 +3,9 @@ title: Efficient Forecasting of Economic Indicators Using Lightweight Time Serie
   Models in Resource-Constrained Environments
 abstract: The accurate prediction of economic indicators is essential for decision-making
   in organisations operating with restricted computational capabilities. This study
-  investigates lightweight time series forecasting models—Naı̈ve Forecast, Exponential
+  investigates lightweight time series forecasting models—Naïve Forecast, Exponential
   Smoothing, ARIMA, and Prophet—applied to predicting exchange rate, GDP growth, inflation
-  rate, and interest rate. Results show that simpler models, particularly Naı̈ve and
+  rate, and interest rate. Results show that simpler models, particularly Naïve and
   Exponential Smoothing, achieve competitive accuracy across most indicators while
   maintaining significantly lower computational cost. This study provides practical
   insights for deploying efficient forecasting solutions in low-resource settings.
